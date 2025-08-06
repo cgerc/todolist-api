@@ -18,12 +18,9 @@ def add_new_todo():
 def hello_world():
     return jsonify (todos)
 
-@app.route('/todos/<int:position>', methods=['DELETE'])
-def delete_todo(position):
-    print("This is the position to delete:", position)
-    return 'something'
 
-@app.route('/todos/<int:position>'), methods=['DELETE'])
+
+@app.route('/todos/<int:position>', methods=['DELETE'])
 def delete_todo(position):
     print("This is the position to delete:", position)
     del todos[position]
